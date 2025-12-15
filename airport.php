@@ -8,9 +8,12 @@ $text = $argv[1];
         $compte = $text[$i];
     }
  
-while ($text <= 30) {
-    
+while ($i <= 30) {
+    echo ($text . PHP_EOL);
+    return(1);
+}
+if ($i >= 31) {
+    echo str_repeat($text . "\n", 10);
 }
 
-    echo $text . PHP_EOL;
     //penser à faire "" après la commande php
