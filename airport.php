@@ -12,6 +12,7 @@ while ($i <= 30) {
     echo ($text . PHP_EOL);
     return(1);
 }
+
 if ($i >= 31) {
     echo str_repeat($text . "\n", 10);
 }
